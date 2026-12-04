@@ -1,21 +1,82 @@
-<h1 align="center">Hi 👋, I'm Jagriti Gupta</h1>
-<h3 align="center">A passionate Android developer and Cybersecurity enthusiast from India</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=jagriti3103&label=Profile%20views&color=0e75b6&style=flat" alt="jagriti3103" /> </p>
+# Hi 👋, I'm Jagriti Gupta
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=jagriti3103" alt="jagriti3103" /></a> </p>
+### Cybersecurity Specialist | ISO/IEC 27001 Lead Auditor | Microsoft Certified
 
-- 🔭 I’m currently working on **E-commerce App**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jagriti-gpt)
+[![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@jagriti0815)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jagriti0815@gmail.com)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/jagriti31103)
+![Profile Views](https://komarev.com/ghpvc/?username=jagriti3103&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge)
 
-- 🌱 I’m currently learning **Machine Learning**
+</div>
 
-- 👯 I’m looking to collaborate on **android projects**
+---
 
-- 👨‍💻 All of my projects are available at [https://github.com/Jagriti3103?tab=repositories](https://github.com/Jagriti3103?tab=repositories)
+### About Me
 
-- 📫 How to reach me **jagriti0815@gmail.com**
+- 🛡️ **Cybersecurity Specialist** at ViC IT Consulting — focusing on **GRC (ISO/IEC 27001, 27017, 27018)**, threat modelling, third-party risk management (TPRM), and cloud/identity security.
+- 📜 **ISO/IEC 27001:2022 Lead Auditor** & **Microsoft Certified (SC-300, SC-400)** — currently preparing for **CISA**.
+- ⚙️ I bridge security and engineering by building **custom risk-tracking & compliance automation tools**, backed by a strong foundation in **Android & software development**.
+- ✍️ I write about cybersecurity, governance, and tech on **[Medium](https://medium.com/@jagriti0815)**.
+- 📫 Reach me at **jagriti0815@gmail.com**.
 
-- ⚡ Fun fact **I write!**
+---
+
+### Certifications
+
+<p align="left">
+  <img src="https://img.shields.io/badge/ISO%2FIEC_27001:2022-Lead_Auditor-0052CC?style=flat-square&logo=shield&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microsoft_Certified-SC--300_Identity_%26_Access-0078D4?style=flat-square&logo=microsoft&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microsoft_Certified-SC--400_Info_Protection-0078D4?style=flat-square&logo=microsoft&logoColor=white" />
+  <img src="https://img.shields.io/badge/CISA-In_Progress-2EA44F?style=flat-square&logo=isaca&logoColor=white" />
+</p>
+
+---
+
+### Security Stack & Engineering Roots
+
+**Security, Cloud & Compliance**
+<p align="left">
+  <img src="https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microsoft_Defender-0078D4?style=flat-square&logo=microsoft&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microsoft_Purview-5C2D91?style=flat-square&logo=microsoft&logoColor=white" />
+  <img src="https://img.shields.io/badge/Entra_ID_%2F_Intune-0089D6?style=flat-square&logo=microsoftazure&logoColor=white" />
+  <img src="https://img.shields.io/badge/Imperva_DAM-1A1A2E?style=flat-square&logoColor=white" />
+  <img src="https://img.shields.io/badge/Symantec_EP-FDB511?style=flat-square&logo=symantec&logoColor=black" />
+  <img src="https://img.shields.io/badge/ISO_27001_%7C_NIST_%7C_COBIT-0F172A?style=flat-square&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux_(Ubuntu_%2F_SUSE)-E95420?style=flat-square&logo=ubuntu&logoColor=white" />
+</p>
+
+**Development & Scripting**
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript_%2F_Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL_%2F_MongoDB-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+</p>
+
+---
+
+### GitHub Activity
+
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=jagriti3103&show_icons=true&theme=slateorange&hide_border=true" alt="GitHub Stats" />
+  <img height="165em" src="https://github-readme-streak-stats.herokuapp.com/?user=jagriti3103&theme=slateorange&hide_border=true" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <br />
+  <a href="https://www.buymeacoffee.com/just_j.ing">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="40" alt="Buy Me A Coffee" />
+  </a>
+</div>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
